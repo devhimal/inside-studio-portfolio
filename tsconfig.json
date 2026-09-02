@@ -1,7 +1,11 @@
 {
   "compilerOptions": {
     "target": "ES2017",
-    "lib": ["dom", "dom.iterable", "esnext"],
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
     "allowJs": true,
     "skipLibCheck": true,
     "strict": true,
@@ -13,7 +17,7 @@
     "isolatedModules": true,
     "experimentalDecorators": true,
     "emitDecoratorMetadata": true,
-    "jsx": "preserve",
+    "jsx": "react-jsx",
     "incremental": true,
     "plugins": [
       {
@@ -22,15 +26,28 @@
     ],
     "baseUrl": ".",
     "paths": {
-      "@/*": ["./*"],
-      "@/atoms": ["./components/atoms"],
-      "@/molecules": ["./components/molecules"],
-      "@/organisms": ["./components/organisms"],
-      "@/organisms": ["./components/organisms/*"],
-      "@/atoms": ["./components/atoms/*"],
-      "@/molecules": ["./components/molecules/*"]
+      "@/*": [
+        "./*"
+      ],
+      "@/atoms": [
+        "./components/atoms/*"
+      ],
+      "@/molecules": [
+        "./components/molecules/*"
+      ],
+      "@/organisms": [
+        "./components/organisms/*"
+      ]
     }
   },
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
-  "exclude": ["node_modules"]
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts"
+  ],
+  "exclude": [
+    "node_modules"
+  ]
 }
