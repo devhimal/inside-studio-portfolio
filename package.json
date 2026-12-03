@@ -15,7 +15,7 @@
     "react": "19.2.8",
     "react-dom": "19.2.8",
     "reflect-metadata": "^0.2.2",
-    "typeorm": "^0.3.25",
+    "typeorm": "^0.3.26",
     "zod": "^4.0.14"
   },
   "devDependencies": {
